@@ -1,7 +1,10 @@
-<h1 align="center">Hi, I'm Muhammad Afaq 👋</h1>
-<p align="center">
-  BS Artificial Intelligence Student | Python • Java • C++ | Web Scraping & Machine Learning
-</p>
+<div align="center">
+
+[![Typing header](https://gitshine.com/typing?lines=Hi,+I%27m+Muhammad+Afaq+%F0%9F%91%8B;BS+Artificial+Intelligence+Student+%F0%9F%A4%96;Python+%E2%80%A2+Java+%E2%80%A2+C%2B%2B+%F0%9F%92%BB;Machine+Learning+%26+Web+Scraping+%F0%9F%95%B8%EF%B8%8F&style=hero)](https://gitshine.com/widgets)
+
+[![Profile views](https://gitshine.com/views/YOUR-GITHUB-USERNAME?style=badge)](https://gitshine.com/widgets)
+
+</div>
 
 ---
 
@@ -42,18 +45,29 @@
 
 ---
 
-## 📊 GitHub Stats
+## 📊 My GitHub
 
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=YOUR-GITHUB-USERNAME&show_icons=true&theme=tokyonight" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR-GITHUB-USERNAME&layout=compact&theme=tokyonight" />
+  <a href="https://gitshine.com/stats/YOUR-GITHUB-USERNAME">
+    <img src="https://gitshine.com/card/YOUR-GITHUB-USERNAME" alt="GitHub stats" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://gitshine.com/stats/YOUR-GITHUB-USERNAME#badges">
+    <img src="https://gitshine.com/badges/YOUR-GITHUB-USERNAME" alt="GitHub badges" />
+  </a>
+</p>
+
+<p align="center">
+  See my year on GitHub: <a href="https://gitshine.com/wrapped/YOUR-GITHUB-USERNAME">GitHub Wrapped</a>
 </p>
 
 ---
 
 ## 🤝 Connect With Me
 
-<p>
+<p align="center">
   <a href="https://www.linkedin.com/in/afaq-ahmed-63069743b/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
 </p>
 
